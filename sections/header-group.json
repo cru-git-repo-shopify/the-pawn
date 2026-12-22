@@ -105,11 +105,99 @@
       "type": "cru-side-cart",
       "name": "CRU Side Cart",
       "settings": {}
+    },
+    "rich_text_3MnEzt": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_iHnanz": {
+          "type": "heading",
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": 30,
+            "heading_size_mb": 30,
+            "heading_line_height": 1,
+            "heading_color": "#000"
+          }
+        },
+        "text_PwqDL8": {
+          "type": "text",
+          "settings": {
+            "text": "Mix and match any of our wines. Minimum order 6 bottles.         Order in multiples of 6, 12, 18, 24 and so on.",
+            "text_size": 25,
+            "text_size_mb": 12,
+            "text_font_weight": "400",
+            "text_line_height": 1,
+            "margin_top_text": 20,
+            "text_color": "#000",
+            "text_width": "800px"
+          }
+        },
+        "button_8f7GPN": {
+          "type": "button",
+          "settings": {
+            "button_style": "button_1",
+            "button_label": "Button label",
+            "button_link": "",
+            "margin_top_button": 30,
+            "enable_underline_button": false,
+            "button_color": "#fff",
+            "button_border_color": "#000",
+            "button_bg_color": "#000",
+            "button_bg_gradient": "",
+            "button_color_hover": "#000",
+            "button_border_color_hover": "#000",
+            "button_bg_color_hover": "#fff",
+            "button_bg_gradient_hover": "",
+            "button_width": "270px"
+          }
+        },
+        "social_media_hAi446": {
+          "type": "social_media",
+          "settings": {
+            "social_spacing_top": 0,
+            "social_spacing_bottom": 0,
+            "social_icon_color": "",
+            "social_icon_background_color": "",
+            "social_icon_background_gradient": "",
+            "social_icon_hover_color": "",
+            "social_icon_background_hover_color": "",
+            "social_icon_background_hover_gradient": "",
+            "social_icon_ring_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_iHnanz",
+        "text_PwqDL8",
+        "button_8f7GPN",
+        "social_media_hAi446"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "container": "container",
+        "padding_full_width": 0,
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "color_border_bottom": "#e8e8e8",
+        "enable_minus_mg_top": false,
+        "minus_spacing_top": -100,
+        "rich_text_bg": "#fff",
+        "rich_text_bg_gradient": "",
+        "enable_column": false,
+        "content_align": "center",
+        "mg_top_desktop": 50,
+        "mg_top_tablet": 50,
+        "mg_top_mobile": 50,
+        "mg_bottom_desktop": 50,
+        "mg_bottom_tablet": 50,
+        "mg_bottom_mobile": 50
+      }
     }
   },
   "order": [
     "cru_header_1_fjeqqT",
     "header-mobile",
-    "cru_side_cart_Uw3z7t"
+    "cru_side_cart_Uw3z7t",
+    "rich_text_3MnEzt"
   ]
 }
