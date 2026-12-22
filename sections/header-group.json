@@ -109,14 +109,14 @@
     "rich_text_3MnEzt": {
       "type": "rich-text",
       "blocks": {
-        "heading_iHnanz": {
+        "heading_iA47an": {
           "type": "heading",
           "settings": {
             "heading": "Talk about your brand",
             "heading_size": 30,
             "heading_size_mb": 30,
             "heading_line_height": 1,
-            "heading_color": "#000"
+            "heading_color": "#000000"
           }
         },
         "text_PwqDL8": {
@@ -134,7 +134,7 @@
         }
       },
       "block_order": [
-        "heading_iHnanz",
+        "heading_iA47an",
         "text_PwqDL8"
       ],
       "name": "t:sections.rich-text.presets.name",
