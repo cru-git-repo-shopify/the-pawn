@@ -174,43 +174,11 @@
         "heading_iAizxE": {
           "type": "heading",
           "settings": {
-            "heading": "Talk about your brand",
+            "heading": "Thank you so much for your order.",
             "heading_size": 30,
             "heading_size_mb": 30,
             "heading_line_height": 1,
             "heading_color": "#000"
-          }
-        },
-        "text_kQmG9n": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
-            "text_size": 16,
-            "text_size_mb": 12,
-            "text_font_weight": "400",
-            "text_line_height": 1,
-            "margin_top_text": 20,
-            "text_color": "#000",
-            "text_width": "800px"
-          }
-        },
-        "button_HWEBfM": {
-          "type": "button",
-          "settings": {
-            "button_style": "button_1",
-            "button_label": "Button label",
-            "button_link": "",
-            "margin_top_button": 30,
-            "enable_underline_button": false,
-            "button_color": "#fff",
-            "button_border_color": "#000",
-            "button_bg_color": "#000",
-            "button_bg_gradient": "",
-            "button_color_hover": "#000",
-            "button_border_color_hover": "#000",
-            "button_bg_color_hover": "#fff",
-            "button_bg_gradient_hover": "",
-            "button_width": "270px"
           }
         },
         "social_media_46CfTb": {
@@ -230,8 +198,6 @@
       },
       "block_order": [
         "heading_iAizxE",
-        "text_kQmG9n",
-        "button_HWEBfM",
         "social_media_46CfTb"
       ],
       "name": "t:sections.rich-text.presets.name",
