@@ -9,6 +9,58 @@
  */
 {
   "sections": {
+    "rich_text_TqqBLR": {
+      "type": "rich-text",
+      "blocks": {
+        "text_iMwKrd": {
+          "type": "text",
+          "settings": {
+            "text": "Mix and match any of our wines. Minimum order 6 bottles. Order in multiples of 6, 12, 18, 24, 300",
+            "text_size": 16,
+            "text_size_mb": 12,
+            "text_font_weight": "400",
+            "text_line_height": 1,
+            "margin_top_text": 20,
+            "text_color": "#000000",
+            "text_width": "800px"
+          }
+        },
+        "heading_iAizxE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Thank you so much for your order.",
+            "heading_size": 30,
+            "heading_size_mb": 30,
+            "heading_line_height": 1,
+            "heading_color": "#000"
+          }
+        }
+      },
+      "block_order": [
+        "text_iMwKrd",
+        "heading_iAizxE"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "container": "container",
+        "padding_full_width": 0,
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "color_border_bottom": "#e8e8e8",
+        "enable_minus_mg_top": false,
+        "minus_spacing_top": -100,
+        "rich_text_bg": "#fff",
+        "rich_text_bg_gradient": "",
+        "enable_column": false,
+        "content_align": "center",
+        "mg_top_desktop": 50,
+        "mg_top_tablet": 50,
+        "mg_top_mobile": 50,
+        "mg_bottom_desktop": 50,
+        "mg_bottom_tablet": 50,
+        "mg_bottom_mobile": 50
+      }
+    },
     "main": {
       "type": "main-cart",
       "settings": {
@@ -166,73 +218,6 @@
         "mg_bottom_desktop": 0,
         "mg_bottom_tablet": 0,
         "mg_bottom_mobile": 0
-      }
-    },
-    "rich_text_TqqBLR": {
-      "type": "rich-text",
-      "blocks": {
-        "text_iMwKrd": {
-          "type": "text",
-          "settings": {
-            "text": "Mix and match any of our wines. Minimum order 6 bottles. Order in multiples of 6, 12, 18, 24, 300",
-            "text_size": 16,
-            "text_size_mb": 12,
-            "text_font_weight": "400",
-            "text_line_height": 1,
-            "margin_top_text": 20,
-            "text_color": "#000000",
-            "text_width": "800px"
-          }
-        },
-        "heading_iAizxE": {
-          "type": "heading",
-          "settings": {
-            "heading": "Thank you so much for your order.",
-            "heading_size": 30,
-            "heading_size_mb": 30,
-            "heading_line_height": 1,
-            "heading_color": "#000"
-          }
-        },
-        "social_media_46CfTb": {
-          "type": "social_media",
-          "settings": {
-            "social_spacing_top": 0,
-            "social_spacing_bottom": 0,
-            "social_icon_color": "",
-            "social_icon_background_color": "",
-            "social_icon_background_gradient": "",
-            "social_icon_hover_color": "",
-            "social_icon_background_hover_color": "",
-            "social_icon_background_hover_gradient": "",
-            "social_icon_ring_color": ""
-          }
-        }
-      },
-      "block_order": [
-        "text_iMwKrd",
-        "heading_iAizxE",
-        "social_media_46CfTb"
-      ],
-      "name": "t:sections.rich-text.presets.name",
-      "settings": {
-        "container": "container",
-        "padding_full_width": 0,
-        "enable_border_top": false,
-        "enable_border_bottom": false,
-        "color_border_bottom": "#e8e8e8",
-        "enable_minus_mg_top": false,
-        "minus_spacing_top": -100,
-        "rich_text_bg": "#fff",
-        "rich_text_bg_gradient": "",
-        "enable_column": false,
-        "content_align": "center",
-        "mg_top_desktop": 50,
-        "mg_top_tablet": 50,
-        "mg_top_mobile": 50,
-        "mg_bottom_desktop": 50,
-        "mg_bottom_tablet": 50,
-        "mg_bottom_mobile": 50
       }
     }
   },
