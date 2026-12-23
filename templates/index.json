@@ -639,7 +639,7 @@
             "mobile_x_alignment": "center",
             "allow_overlay": false,
             "overlay_color": "",
-            "hero_heading": "<h1>THE PAWN CELLAR DOOR</h1>",
+            "hero_heading": "<p>THE PAWN CELLAR DOOR</p>",
             "heading_color": "#FFFFFF",
             "hero_subheading": "Discover our wines in the heart of Langhorne Creek",
             "hero_button": "VISIT CELLAR DOOR",
