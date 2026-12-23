@@ -171,6 +171,19 @@
     "rich_text_TqqBLR": {
       "type": "rich-text",
       "blocks": {
+        "text_iMwKrd": {
+          "type": "text",
+          "settings": {
+            "text": "Mix and match any of our wines. Minimum order 6 bottles. Order in multiples of 6, 12, 18, 24, 300",
+            "text_size": 16,
+            "text_size_mb": 12,
+            "text_font_weight": "400",
+            "text_line_height": 1,
+            "margin_top_text": 20,
+            "text_color": "#000000",
+            "text_width": "800px"
+          }
+        },
         "heading_iAizxE": {
           "type": "heading",
           "settings": {
@@ -197,6 +210,7 @@
         }
       },
       "block_order": [
+        "text_iMwKrd",
         "heading_iAizxE",
         "social_media_46CfTb"
       ],
@@ -223,8 +237,8 @@
     }
   },
   "order": [
+    "rich_text_TqqBLR",
     "main",
-    "16497261635f6f948e",
-    "rich_text_TqqBLR"
+    "16497261635f6f948e"
   ]
 }
