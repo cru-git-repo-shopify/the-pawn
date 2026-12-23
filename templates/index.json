@@ -72,7 +72,7 @@
             "font_size_heading_mb": 24,
             "margin_bottom_heading": 20,
             "font_weight_heading": "600",
-            "color_heading": "#232323",
+            "color_heading": "#FFFFFF",
             "color_heading_mb": "#fff",
             "border_title": "border_s1",
             "border_color_title": "#232323",
@@ -94,12 +94,12 @@
             "color_countdown_mb": "#fff",
             "countdown_margin_bottom": 35,
             "content_width": 475,
-            "bg_color_content": "",
+            "bg_color_content": "#050505",
             "align": "center",
             "align_items": "center",
-            "position": "left",
-            "custom_horizontal": "",
-            "custom_vertical": "",
+            "position": "custom",
+            "custom_horizontal": "25",
+            "custom_vertical": "50",
             "btn_text": "Shop Our Wines",
             "link": "shopify://collections",
             "btn_icon": "",
@@ -116,9 +116,9 @@
             "btn_text_2": "Visit the Cellar Door",
             "link_2": "shopify://pages/visit-the-cellar-door",
             "btn_icon_2": "",
-            "button_color_2": "#fff",
-            "button_border_2": "#232323",
-            "button_background_2": "#232323",
+            "button_color_2": "#050505",
+            "button_border_2": "#FFFFFF",
+            "button_background_2": "#FFFFFF",
             "button_background_2_gradient": "",
             "button_color_hover_2": "#fff",
             "button_border_hover_2": "#232323",
@@ -144,7 +144,7 @@
         "id_section": "",
         "container": "fullwidth",
         "padding_full_width": 0,
-        "display_type": "slide",
+        "display_type": "list",
         "enable_arrows": false,
         "arrows_position": "",
         "enable_dots": false,
@@ -624,6 +624,39 @@
         "button_border_color": "rgba(0,0,0,0)",
         "button_border_hover_color": "rgba(0,0,0,0)"
       }
+    },
+    "cru_hero_slider_QMgCCK": {
+      "type": "cru-hero-slider",
+      "blocks": {
+        "slide_Hc9z79": {
+          "type": "slide",
+          "settings": {
+            "bg_image": "shopify://shop_images/229A3587_meg_hansen_photography.jpg",
+            "y_alignment": "center",
+            "x_alignment": "center",
+            "mobile_bg_image": "shopify://shop_images/229A3587_meg_hansen_photography.jpg",
+            "mobile_y_alignment": "center",
+            "mobile_x_alignment": "center",
+            "allow_overlay": false,
+            "overlay_color": "",
+            "hero_heading": "<p>THE PAWN CELLAR DOOR</p>",
+            "heading_color": "#FFFFFF",
+            "hero_subheading": "Discover our wines in the heart of Langhorne Creek",
+            "hero_button": "VISIT CELLAR DOOR",
+            "hero_btn_link": "https://www.thepawn.com.au/pages/visit-the-cellar-door",
+            "has_nxt_btn": false,
+            "nxt_btn_txt": "",
+            "has_prev_btn": false,
+            "prev_btn_txt": "",
+            "header_type": "light"
+          }
+        }
+      },
+      "block_order": [
+        "slide_Hc9z79"
+      ],
+      "name": "CRU Hero Slider",
+      "settings": {}
     }
   },
   "order": [
@@ -635,6 +668,7 @@
     "cru_stack_zVdWKr",
     "cru_stack_YKa94t",
     "cru_stack_UNAr7H",
-    "cru_cta_grid_jJNeNc"
+    "cru_cta_grid_jJNeNc",
+    "cru_hero_slider_QMgCCK"
   ]
 }
