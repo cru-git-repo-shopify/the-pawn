@@ -18,6 +18,7 @@
         "menu": "main-menu",
         "menu_style": "LLRM",
         "svg_logo": "",
+        "logo_mobile": "shopify://shop_images/2_1.png",
         "show_login_icon": true,
         "show_cart_icon": true,
         "social_ig": true,
